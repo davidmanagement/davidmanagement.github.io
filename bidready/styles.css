@@ -228,3 +228,29 @@ body {
     align-items: flex-start;
   }
 }
+
+a {
+  color: var(--amber);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--amber-hover);
+}
+
+.discount-note {
+  margin: 2rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.discount-note strong {
+  color: var(--text);
+  font-family: var(--mono);
+  font-weight: 500;
+}
+

@@ -676,6 +676,74 @@ a:hover {
   color: var(--text-dim) !important;
 }
 
+/* ——— Templates / bid lists ——— */
+.tools {
+  padding: 4.25rem 0;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.tools .section-head h2 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.5vw, 2.15rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.product-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.product-list li {
+  padding: 1.15rem 1.25rem 1.2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.product-list a {
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.product-list a:hover {
+  color: var(--accent-hover);
+}
+
+.product-list p {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+.tools-note {
+  margin: 1.25rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.tools-note strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .tools {
+    padding: 3.25rem 0;
+  }
+}
+
 /* ——— Mobile nav ——— */
 @media (max-width: 768px) {
   .nav-toggle {
