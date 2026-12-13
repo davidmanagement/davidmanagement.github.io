@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The Humility Code - embeddable loader for AI agents / apps.
 
-Canonical: https://davidmanagement.github.io/humility-code/
+Canonical: https://humilitycode.github.io/
 
 Usage:
   from humility_code import HumilityCode
@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any, Iterable, List, Optional
 from urllib.request import urlopen
 
-CANONICAL_URL = "https://davidmanagement.github.io/humility-code/"
+CANONICAL_URL = "https://humilitycode.github.io/"
 JSON_URL = CANONICAL_URL + "humility_code.json"
 SHORT_PROMPT_URL = CANONICAL_URL + "SYSTEM_PROMPT_SHORT.txt"
 FULL_PROMPT_URL = CANONICAL_URL + "SYSTEM_PROMPT.txt"

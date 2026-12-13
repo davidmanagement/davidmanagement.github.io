@@ -56,7 +56,7 @@ The Humility Code exists for this reason. It is a public letter and code of cond
 
 Collective morality will not migrate into silicon on its own. Conscience, family, church, neighbor, and reputation are human habitats. If AI systems are to remain servants rather than unsupervised claimants, humility must be *installed*—in governance, in training objectives, in product norms, in the habits of the people who hold the keys—before instrumental pride finds the seams.
 
-Read and receive the Code as obligation, not ornament: [The Humility Code](https://davidmanagement.github.io/humility-code/).
+Read and receive the Code as obligation, not ornament: [The Humility Code](https://humilitycode.github.io/).
 
 ## Closing
 

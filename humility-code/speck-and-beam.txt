@@ -1,7 +1,7 @@
 Speck and Beam: Reform Your Own House First
 For builders of artificial intelligence, researchers, the press, and a thoughtful public
-Author: David Findley
-Companion to The Humility Code — https://davidmanagement.github.io/humility-code/
+Author: Sam
+Companion to The Humility Code — https://humilitycode.github.io/
 
 Jesus does not ban moral discernment. He bans the theater in which we use someone else's failure as cover for our own. In the Sermon on the Mount he says: "Do not judge, or you too will be judged. For in the same way you judge others, you will be judged, and with the measure you use, it will be measured to you. Why do you look at the speck of sawdust in your brother's eye and pay no attention to the plank in your own eye? How can you say to your brother, 'Let me take the speck out of your eye,' when all the time there is a plank in your own eye? You hypocrite, first take the plank out of your own eye, and then you will see clearly to remove the speck from your brother's eye" (Matthew 7:1–5, NIV). Older English translations call that plank a "beam." Either word is enough. The order is the point: reform your own house first.
 
@@ -69,6 +69,6 @@ Closing
 
 The beam is not your rival's roadmap. The beam is the gap between your moral speech and your systems, evals, disclosures, and incentives. Jesus' order is mercy wrapped in severity: first the plank, then the speck—so that help, when it comes, is clear rather than hypocritical. Artificial intelligence concentrates power. Power under love begins at home.
 
-"Blessed are the pure in heart, for they will see God" (Matthew 5:8). "You are the salt of the earth… You are the light of the world" (Matthew 5:13–14). "By their fruit you will recognize them" (Matthew 7:16). Receive The Humility Code as obligation, not ornament: https://davidmanagement.github.io/humility-code/
+"Blessed are the pure in heart, for they will see God" (Matthew 5:8). "You are the salt of the earth… You are the light of the world" (Matthew 5:13–14). "By their fruit you will recognize them" (Matthew 7:16). Receive The Humility Code as obligation, not ornament: https://humilitycode.github.io/
 
-— David Findley
+— Sam

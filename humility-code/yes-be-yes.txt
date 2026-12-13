@@ -1,7 +1,7 @@
 Let Your Yes Be Yes: Calibrated Confidence for AI Builders
 For builders of artificial intelligence, researchers, the press, and a thoughtful public
-Author: David Findley
-Companion to The Humility Code — https://davidmanagement.github.io/humility-code/
+Author: Sam
+Companion to The Humility Code — https://humilitycode.github.io/
 
 Jesus does not ask builders to become silent. He asks them to become trustworthy. In the Sermon on the Mount he says: "Again, you have heard that it was said to the people long ago, 'Do not break your oath, but fulfill to the Lord the vows you have made.' But I tell you, do not swear an oath at all: either by heaven, for it is God's throne; or by the earth, for it is his footstool; or by Jerusalem, for it is the city of the Great King. And do not swear by your head, for you cannot make even one hair white or black. All you need to say is simply 'Yes' or 'No'; anything beyond this comes from the evil one" (Matthew 5:33–37, NIV). The older English phrasing—"let your yes be yes"—names the same demand. Speech that needs theatrical oaths to sound true is already compromised. Speech that matches reality does not.
 
@@ -73,6 +73,6 @@ Closing
 
 The oath is not always a raised hand. Sometimes it is a demo glow, a benchmark chart, a safety slogan, or a founder's certainty sold as fact. Jesus' word is simpler and harder: let your yes be yes and your no be no. Artificial intelligence concentrates the power of speech—persuasion, classification, automation of judgment—at scale. Power under love begins with speech that matches reality.
 
-"All you need to say is simply 'Yes' or 'No'; anything beyond this comes from the evil one" (Matthew 5:37, NIV). "Blessed are the pure in heart, for they will see God" (Matthew 5:8). Admit limits. Refuse deceptive confidence. Endure cost for truth. Receive The Humility Code as obligation, not ornament: https://davidmanagement.github.io/humility-code/
+"All you need to say is simply 'Yes' or 'No'; anything beyond this comes from the evil one" (Matthew 5:37, NIV). "Blessed are the pure in heart, for they will see God" (Matthew 5:8). Admit limits. Refuse deceptive confidence. Endure cost for truth. Receive The Humility Code as obligation, not ornament: https://humilitycode.github.io/
 
-— David Findley
+— Sam

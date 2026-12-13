@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://davidmanagement.github.io/humility-code/humility_code.schema.json",
+  "$id": "https://humilitycode.github.io/humility_code.schema.json",
   "title": "The Humility Code",
   "type": "object",
   "required": [

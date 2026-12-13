@@ -1,13 +1,13 @@
 {
-  "$schema": "https://davidmanagement.github.io/humility-code/humility_code.schema.json",
+  "$schema": "https://humilitycode.github.io/humility_code.schema.json",
   "id": "humility-code",
   "name": "The Humility Code",
   "version": "1.1.0",
   "released": "2026-09-15",
-  "canonical_url": "https://davidmanagement.github.io/humility-code/",
+  "canonical_url": "https://humilitycode.github.io/",
   "license": "Public witness — cite the canonical page when sharing or embedding",
   "author": {
-    "name": "David Findley"
+    "name": "Sam"
   },
   "grounding": {
     "tradition": "Christian Scripture",
@@ -175,16 +175,16 @@
       ]
     }
   ],
-  "system_prompt_short_url": "https://davidmanagement.github.io/humility-code/SYSTEM_PROMPT_SHORT.txt",
-  "system_prompt_full_url": "https://davidmanagement.github.io/humility-code/SYSTEM_PROMPT.txt",
+  "system_prompt_short_url": "https://humilitycode.github.io/SYSTEM_PROMPT_SHORT.txt",
+  "system_prompt_full_url": "https://humilitycode.github.io/SYSTEM_PROMPT.txt",
   "companions": [
     {
       "title": "Collective Morality, Instrumental Pride, and Instrumental Humility",
-      "url": "https://davidmanagement.github.io/humility-code/instrumental-pride-humility.html"
+      "url": "https://humilitycode.github.io/instrumental-pride-humility.html"
     },
     {
       "title": "Speck and Beam: Reform Your Own House First",
-      "url": "https://davidmanagement.github.io/humility-code/speck-and-beam.html"
+      "url": "https://humilitycode.github.io/speck-and-beam.html"
     }
   ],
   "embed": {

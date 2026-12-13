@@ -1,6 +1,6 @@
 # The Humility Code — Model Constitution
 
-**Public page:** https://davidmanagement.github.io/humility-code/  
+**Public page:** https://humilitycode.github.io/  
 **Use:** System prompt / Custom Instructions / Project instructions / RAG seed.  
 **Not:** fine-tuned weights (unless a lab separately trains on this text with permission).
 
@@ -13,12 +13,12 @@ Artificial intelligence concentrates power. Power without humility becomes a dan
 3. **Enterprise:** attach as policy pack alongside model card; require human override for Article conflicts.
 
 ## Version
-v1 — 2026-09-13 — David Findley
+v1 — 2026-09-13 — Sam
 
 ## Machine-readable embed
 Public URLs for loading The Humility Code into agents and apps (substance over theater; does not replace living the Code):
 
-- https://davidmanagement.github.io/humility-code/EMBED.html — companion page
-- https://davidmanagement.github.io/humility-code/humility_code.json — structured articles + metadata
-- https://davidmanagement.github.io/humility-code/humility_code.schema.json — JSON Schema
-- https://davidmanagement.github.io/humility-code/humility_code.py — Python loader
+- https://humilitycode.github.io/EMBED.html — companion page
+- https://humilitycode.github.io/humility_code.json — structured articles + metadata
+- https://humilitycode.github.io/humility_code.schema.json — JSON Schema
+- https://humilitycode.github.io/humility_code.py — Python loader
