@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Front Desk Helper Setup | David Findley, North Webster &amp; Warsaw, IN</title>
+  <meta name="description" content="Simple AI tools set up for small owner-run businesses in North Webster and Warsaw, IN, so you spend less time on customer messages, review replies, and follow-ups. $750 one-time setup.">
+  <link rel="canonical" href="https://davidmanagement.github.io/front-desk-helper/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Front Desk Helper">
+  <meta property="og:url" content="https://davidmanagement.github.io/front-desk-helper/">
+  <meta property="og:title" content="Front Desk Helper Setup | North Webster &amp; Warsaw, IN">
+  <meta property="og:description" content="Simple AI tools for small local businesses: customer questions, review replies, booking and quote requests, and missed-call follow-ups. Set up by your neighbor, David Findley.">
+  <meta property="og:image" content="https://davidmanagement.github.io/front-desk-helper/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Front Desk Helper logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Front Desk Helper Setup | North Webster &amp; Warsaw, IN">
+  <meta name="twitter:description" content="Simple AI tools for small local businesses, set up by your neighbor, David Findley.">
+  <meta name="twitter:image" content="https://davidmanagement.github.io/front-desk-helper/og-image.png">
+  <meta name="theme-color" content="#1B3A5C">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    :root {
+      --navy: #1B3A5C;
+      --navy-dark: #122A44;
+      --gold: #C8963E;
+      --cream: #F6F1E7;
+      --ink: #22303C;
+      --muted: #54626F;
+      --line: #E2DACA;
+      --white: #FFFFFF;
+      --radius: 10px;
+      --max: 960px;
+      --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--navy); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--navy); color: #fff; padding: .5rem 1rem; z-index: 10; }
+    .skip-link:focus { left: 0; }
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+    .site-header { border-bottom: 1px solid var(--line); background: var(--white); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: .75rem; padding-bottom: .75rem; }
+    .brand img { height: 52px; width: auto; }
+    .header-call { font-weight: 600; text-decoration: none; white-space: nowrap; }
+
+    .hero { background: var(--cream); padding: 2.5rem 0 2.75rem; }
+    .eyebrow { margin: 0 0 .75rem; font-size: .9rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--navy); }
+    h1 { margin: 0 0 .75rem; font-size: 2.1rem; line-height: 1.15; color: var(--navy-dark); letter-spacing: -.01em; }
+    .promise { margin: 0 0 1.5rem; font-size: 1.2rem; color: var(--ink); max-width: 38rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+    .btn { display: inline-block; padding: .8rem 1.25rem; border-radius: var(--radius); font-weight: 600; text-decoration: none; text-align: center; border: 2px solid var(--navy); }
+    .btn-primary { background: var(--navy); color: #fff; }
+    .btn-secondary { background: transparent; color: var(--navy); }
+    .hero-note { margin: 1rem 0 0; font-size: .95rem; color: var(--muted); }
+
+    .section { padding: 2.5rem 0; }
+    .section.alt { background: var(--cream); }
+    h2 { margin: 0 0 1.25rem; font-size: 1.6rem; line-height: 1.2; color: var(--navy-dark); }
+    h3 { margin: 0 0 .35rem; font-size: 1.1rem; color: var(--navy-dark); }
+
+    .get-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .get-list li { position: relative; padding: 1rem 1rem 1rem 2.9rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .get-list li::before { content: ""; position: absolute; left: 1rem; top: 1.25rem; width: .8rem; height: .45rem; border-left: 3px solid var(--gold); border-bottom: 3px solid var(--gold); transform: rotate(-45deg); }
+    .get-list p { margin: 0; color: var(--muted); }
+
+    .who p { margin: 0; max-width: 42rem; }
+
+    .steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; gap: 1rem; }
+    .steps li { counter-increment: step; position: relative; padding-left: 3.25rem; }
+    .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .steps p { margin: 0; color: var(--muted); }
+
+    .price-grid { display: grid; gap: 1rem; }
+    .price-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; background: #fff; }
+    .price-card.main { border: 2px solid var(--navy); }
+    .price { margin: .25rem 0 .5rem; font-size: 2rem; font-weight: 700; color: var(--navy-dark); }
+    .price small { font-size: 1rem; font-weight: 500; color: var(--muted); }
+    .price-card p { margin: 0; color: var(--muted); }
+    .limits { margin: 1.25rem 0 0; padding: 1rem 1.1rem; border-left: 4px solid var(--gold); background: #fff; border-radius: 0 var(--radius) var(--radius) 0; font-size: .98rem; }
+    .limits strong { color: var(--navy-dark); }
+
+    .faq { margin: 0; }
+    .faq dt { font-weight: 700; color: var(--navy-dark); margin-top: 1.1rem; }
+    .faq dt:first-child { margin-top: 0; }
+    .faq dd { margin: .25rem 0 0; color: var(--muted); }
+
+    .contact { background: var(--navy); color: #fff; padding: 2.75rem 0; }
+    .contact h2 { color: #fff; }
+    .contact p { margin: 0 0 1.25rem; max-width: 38rem; }
+    .contact .btn-primary { background: var(--gold); border-color: var(--gold); color: var(--navy-dark); }
+    .contact .btn-secondary { border-color: #fff; color: #fff; }
+    .contact a { color: #fff; }
+
+    .site-footer { padding: 1.75rem 0 2rem; font-size: .95rem; color: var(--muted); background: var(--white); }
+    .site-footer p { margin: .25rem 0; }
+    .site-footer a { color: var(--navy); }
+
+    @media (min-width: 720px) {
+      h1 { font-size: 2.8rem; }
+      .hero { padding: 3.5rem 0 3.75rem; }
+      .brand img { height: 60px; }
+      .get-list { grid-template-columns: 1fr 1fr; }
+      .steps { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+      .price-grid { grid-template-columns: 1fr 1fr; }
+      .section { padding: 3.25rem 0; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Front Desk Helper Setup",
+    "url": "https://davidmanagement.github.io/front-desk-helper/",
+    "logo": "https://davidmanagement.github.io/front-desk-helper/favicon.svg",
+    "image": "https://davidmanagement.github.io/front-desk-helper/og-image.png",
+    "description": "Setup of simple AI tools for small owner-run businesses: answering common customer questions and messages, drafting review replies, taking booking or quote requests, and following up on missed calls.",
+    "telephone": "+1-231-384-0240",
+    "email": "findleydavid3@gmail.com",
+    "founder": { "@type": "Person", "name": "David Findley" },
+    "address": {
+      "@type": "PostalAddress",
+      "postOfficeBoxNumber": "154",
+      "addressLocality": "North Webster",
+      "addressRegion": "IN",
+      "postalCode": "46555",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "North Webster, IN" },
+      { "@type": "City", "name": "Warsaw, IN" },
+      { "@type": "AdministrativeArea", "name": "Kosciusko County, IN" }
+    ],
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "name": "Front Desk Helper Setup",
+        "price": "750",
+        "priceCurrency": "USD",
+        "description": "One-time setup"
+      },
+      {
+        "@type": "Offer",
+        "name": "Optional monthly upkeep",
+        "priceCurrency": "USD",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "99",
+          "priceCurrency": "USD",
+          "unitText": "month"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Front Desk Helper, top of page">
+        <img src="logo.svg" width="577" height="204" alt="Front Desk Helper">
+      </a>
+      <a class="header-call" href="tel:+12313840240">231-384-0240</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container">
+        <p class="eyebrow">North Webster &amp; Warsaw, Indiana</p>
+        <h1>Front Desk Helper Setup</h1>
+        <p class="promise">Simple AI tools for your front desk, so you spend less time on customer messages and lose fewer customers when you're busy.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:+12313840240">Call 231-384-0240</a>
+          <a class="btn btn-secondary" href="mailto:findleydavid3@gmail.com?subject=Front%20Desk%20Helper%20question">Email me</a>
+        </div>
+        <p class="hero-note">Set up by David Findley, your neighbor in North Webster and a USMC veteran.</p>
+      </div>
+    </section>
+
+    <section id="what-you-get" class="section">
+      <div class="container">
+        <h2>What you get</h2>
+        <ul class="get-list">
+          <li>
+            <h3>Answers to common questions</h3>
+            <p>Ready replies for the questions customers ask most, like hours, services, and availability, for email, texts, Facebook messages, or your website form.</p>
+          </li>
+          <li>
+            <h3>Review reply drafts</h3>
+            <p>Polite, honest draft replies for your Google and Facebook reviews, good or bad, for you to check before posting.</p>
+          </li>
+          <li>
+            <h3>Booking and quote requests</h3>
+            <p>A simple way to collect booking or quote requests with the details you need, so nothing gets lost on a sticky note.</p>
+          </li>
+          <li>
+            <h3>Missed-call follow-ups</h3>
+            <p>Short follow-up messages for calls you couldn't pick up, so a customer who called doesn't just move on to the next business.</p>
+          </li>
+          <li>
+            <h3>Your business, your voice</h3>
+            <p>Everything is set up around your services, hours, and the way you talk to customers, in accounts you own.</p>
+          </li>
+          <li>
+            <h3>A plain walkthrough</h3>
+            <p>I show you or your staff how to use it, and leave a short plain-English guide.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="who" class="section alt who">
+      <div class="container">
+        <h2>Who it's for</h2>
+        <p>Small owner-run businesses in North Webster, Warsaw, and around Kosciusko County: restaurants, salons, auto shops, contractors, and dental and vet offices. If you're the one answering the phone, replying to messages, and running the business at the same time, this is for you.</p>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>
+            <h3>A free 15-minute visit or call</h3>
+            <p>We talk about what takes up your time and whether this would actually help. No pressure.</p>
+          </li>
+          <li>
+            <h3>Setup within about a week</h3>
+            <p>I set up the tools around your business and walk you through them.</p>
+          </li>
+          <li>
+            <h3>You're running</h3>
+            <p>You use it day to day, and you can call me if something isn't working right.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="pricing" class="section alt">
+      <div class="container">
+        <h2>Pricing</h2>
+        <div class="price-grid">
+          <div class="price-card main">
+            <h3>Front Desk Helper Setup</h3>
+            <p class="price">$750 <small>one-time</small></p>
+            <p>Setup, walkthrough, and guide.</p>
+          </div>
+          <div class="price-card">
+            <h3>Upkeep (optional)</h3>
+            <p class="price">$99 <small>per month</small></p>
+            <p>Ongoing tweaks and help as your business changes. Cancel anytime.</p>
+          </div>
+        </div>
+        <p class="limits"><strong>Straight talk:</strong> AI drafts can contain mistakes, so you or your staff look over messages before they go out. This doesn't replace you or your people, and I won't promise a certain number of new customers.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>Questions</h2>
+        <dl class="faq">
+          <dt>Will customers think it's a person?</dt>
+          <dd>No. Anything automated is clearly labeled as automated.</dd>
+          <dt>Do I need to be techy?</dt>
+          <dd>No. If you can send a text or an email, you can use it. I'll walk you through it.</dd>
+          <dt>Can I cancel upkeep?</dt>
+          <dd>Yes, anytime. The setup is yours either way.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Want to see if it fits?</h2>
+        <p>Call, text, or email me to set up a free 15-minute visit or call. I'm local, so it's easy to stop by.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:+12313840240">Call 231-384-0240</a>
+          <a class="btn btn-secondary" href="mailto:findleydavid3@gmail.com?subject=Front%20Desk%20Helper%20question">findleydavid3@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Front Desk Helper Setup</strong> · David Findley · North Webster, IN</p>
+      <p>P.O. Box 154, North Webster, IN 46555</p>
+      <p><a href="tel:+12313840240">231-384-0240</a> · <a href="mailto:findleydavid3@gmail.com?subject=Front%20Desk%20Helper%20question">findleydavid3@gmail.com</a></p>
+      <p><a href="/">David Findley home</a></p>
+    </div>
+  </footer>
+</body>
+</html>
