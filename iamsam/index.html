@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IamSam · Front Desk Helper Setup | David Findley, North Webster &amp; Warsaw, IN</title>
-  <meta name="description" content="Simple AI tools set up for small owner-run businesses in North Webster and Warsaw, IN, so you spend less time on customer messages, review replies, and follow-ups. $750 one-time setup.">
+  <title>IamSam | Front Desk Helper for Local Businesses | David Findley, North Webster, IN</title>
+  <meta name="description" content="Simple AI tools set up for small owner-run businesses in North Webster and Warsaw, IN, so you spend less time on customer messages, review replies, and follow-ups. Plans from a $750 one-time setup.">
   <link rel="canonical" href="https://davidmanagement.github.io/iamsam/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="IamSam">
   <meta property="og:url" content="https://davidmanagement.github.io/iamsam/">
-  <meta property="og:title" content="IamSam · Front Desk Helper Setup | North Webster &amp; Warsaw, IN">
+  <meta property="og:title" content="IamSam | Front Desk Helper for Local Businesses | North Webster &amp; Warsaw, IN">
   <meta property="og:description" content="Simple AI tools for small local businesses: customer questions, review replies, booking and quote requests, and missed-call follow-ups. Set up by your neighbor, David Findley.">
   <meta property="og:image" content="https://davidmanagement.github.io/iamsam/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="IamSam · Front Desk Helper logo">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="IamSam · Front Desk Helper Setup | North Webster &amp; Warsaw, IN">
+  <meta name="twitter:title" content="IamSam | Front Desk Helper for Local Businesses | North Webster &amp; Warsaw, IN">
   <meta name="twitter:description" content="Simple AI tools for small local businesses, set up by your neighbor, David Findley.">
   <meta name="twitter:image" content="https://davidmanagement.github.io/iamsam/og-image.png">
   <meta name="theme-color" content="#1B3A5C">
@@ -112,13 +112,24 @@
     .site-footer p { margin: .25rem 0; }
     .site-footer a { color: var(--navy); }
 
+    .tagline { margin: -.35rem 0 .9rem; font-size: 1.15rem; font-weight: 600; color: var(--navy); }
+    .plan-name { margin: 0; font-size: .85rem; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
+    .plan-monthly { margin: 0 0 .6rem !important; font-weight: 600; color: var(--navy-dark) !important; }
+    .plan-list { margin: .6rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+    .plan-list li { margin: .2rem 0; }
+    .terms { margin: 1.25rem 0 0; }
+    .terms p { margin: .25rem 0; color: var(--muted); }
+    .terms strong { color: var(--navy-dark); }
+    .narrow p { margin: 0 0 1rem; max-width: 42rem; }
+    .narrow .actions { margin-top: .5rem; }
+
     @media (min-width: 720px) {
       h1 { font-size: 2.8rem; }
       .hero { padding: 3.5rem 0 3.75rem; }
       .brand img { height: 60px; }
       .get-list { grid-template-columns: 1fr 1fr; }
       .steps { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-      .price-grid { grid-template-columns: 1fr 1fr; }
+      .price-grid { grid-template-columns: repeat(3, 1fr); }
       .section { padding: 3.25rem 0; }
     }
   </style>
@@ -126,7 +137,7 @@
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "name": "IamSam · Front Desk Helper Setup",
+    "name": "IamSam",
     "alternateName": "IamSam",
     "url": "https://davidmanagement.github.io/iamsam/",
     "logo": "https://davidmanagement.github.io/iamsam/favicon.svg",
@@ -151,21 +162,24 @@
     "makesOffer": [
       {
         "@type": "Offer",
-        "name": "Front Desk Helper Setup",
+        "name": "Starter: Front Desk Helper Setup",
         "price": "750",
         "priceCurrency": "USD",
-        "description": "One-time setup"
+        "description": "One-time setup. Optional upkeep $99 per month."
       },
       {
         "@type": "Offer",
-        "name": "Optional monthly upkeep",
+        "name": "Growth: Front Office Care",
+        "price": "995",
         "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "99",
-          "priceCurrency": "USD",
-          "unitText": "month"
-        }
+        "description": "One-time setup, plus $249 per month."
+      },
+      {
+        "@type": "Offer",
+        "name": "Full Front Office",
+        "price": "1495",
+        "priceCurrency": "USD",
+        "description": "One-time setup, plus $399 per month."
       }
     ]
   }
@@ -187,8 +201,9 @@
     <section id="top" class="hero">
       <div class="container">
         <p class="eyebrow">North Webster &amp; Warsaw, Indiana</p>
-        <h1>IamSam · Front Desk Helper Setup</h1>
-        <p class="promise">Simple AI tools for your front desk, so you spend less time on customer messages and lose fewer customers when you're busy.</p>
+        <h1>IamSam</h1>
+        <p class="tagline">Front Desk Helper for local businesses</p>
+        <p class="promise">Simple AI tools for your front desk, set up by a local neighbor, so you spend less time on customer messages, reviews and follow-ups.</p>
         <div class="actions">
           <a class="btn btn-primary" href="tel:+12313840240">Call 231-384-0240</a>
           <a class="btn btn-secondary" href="mailto:findleydavid3@gmail.com?subject=IamSam%20question">Email me</a>
@@ -229,14 +244,24 @@
       </div>
     </section>
 
-    <section id="who" class="section alt who">
+    <section id="sample" class="section alt narrow">
+      <div class="container">
+        <h2>See it for your business first</h2>
+        <p>Before we meet, I can prepare a few free sample drafts for your business: answers to common questions, replies to your reviews, and a missed-call text. They're yours to keep, whether or not we work together.</p>
+        <div class="actions">
+          <a class="btn btn-secondary" href="mailto:findleydavid3@gmail.com?subject=Sample%20drafts">Ask for free sample drafts</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="who" class="section who">
       <div class="container">
         <h2>Who it's for</h2>
         <p>Small owner-run businesses in North Webster, Warsaw, and around Kosciusko County: restaurants, salons, auto shops, contractors, and dental and vet offices. If you're the one answering the phone, replying to messages, and running the business at the same time, this is for you.</p>
       </div>
     </section>
 
-    <section id="how" class="section">
+    <section id="how" class="section alt">
       <div class="container">
         <h2>How it works</h2>
         <ol class="steps">
@@ -256,22 +281,58 @@
       </div>
     </section>
 
-    <section id="pricing" class="section alt">
+    <section id="pricing" class="section">
       <div class="container">
         <h2>Pricing</h2>
         <div class="price-grid">
           <div class="price-card main">
+            <p class="plan-name">Starter</p>
             <h3>Front Desk Helper Setup</h3>
             <p class="price">$750 <small>one-time</small></p>
-            <p>Setup, walkthrough, and guide.</p>
+            <p class="plan-monthly">Optional upkeep: $99 per month</p>
+            <p>Setup, walkthrough, and guide. Templates and prompts you use yourself.</p>
           </div>
           <div class="price-card">
-            <h3>Upkeep (optional)</h3>
-            <p class="price">$99 <small>per month</small></p>
-            <p>Ongoing tweaks and help as your business changes. Cancel anytime.</p>
+            <p class="plan-name">Growth</p>
+            <h3>Front Office Care</h3>
+            <p class="price">$995 <small>setup</small></p>
+            <p class="plan-monthly">$249 per month</p>
+            <p>Everything in Starter, plus:</p>
+            <ul class="plan-list">
+              <li>Google Business Profile tune-up</li>
+              <li>Review reply drafts for every new review, posted after you approve</li>
+              <li>Weekly Google profile posts</li>
+              <li>Review requests and follow-ups</li>
+              <li>A one-page monthly report</li>
+            </ul>
+          </div>
+          <div class="price-card">
+            <p class="plan-name">Full</p>
+            <h3>Full Front Office</h3>
+            <p class="price">$1,495 <small>setup</small></p>
+            <p class="plan-monthly">$399 per month</p>
+            <p>Everything in Growth, plus:</p>
+            <ul class="plan-list">
+              <li>Automatic missed-call text-back</li>
+              <li>Website chat or FAQ answers</li>
+              <li>Online booking or request form</li>
+              <li>Staff training session</li>
+            </ul>
           </div>
         </div>
+        <div class="terms">
+          <p><strong>Payment terms:</strong> Half the setup fee up front, and half once setup is done and you've seen it working. Monthly plans are month to month, no contract, cancel anytime, and billed in advance each month.</p>
+          <p><strong>Upgrading:</strong> If you start with Starter and upgrade to Growth or Full within 90 days, your $750 setup is credited toward the new setup fee.</p>
+          <p><strong>Tools:</strong> Tools stay in your name. Most are free; if a plan needs a paid tool, I'll tell you the cost before we start.</p>
+        </div>
         <p class="limits"><strong>Straight talk:</strong> AI drafts can contain mistakes, so you or your staff look over messages before they go out. This doesn't replace you or your people, and I won't promise a certain number of new customers.</p>
+      </div>
+    </section>
+
+    <section id="results" class="section alt narrow">
+      <div class="container">
+        <h2>How you'll know it's working</h2>
+        <p>At the start I write down where things stand: your review count, how many reviews have replies, and how much time you spend on messages. Each month on Growth and Full, you get a one-page report with the same numbers, so you can see what was done and what changed.</p>
       </div>
     </section>
 
@@ -283,8 +344,14 @@
           <dd>No. Anything automated is clearly labeled as automated.</dd>
           <dt>Do I need to be techy?</dt>
           <dd>No. If you can send a text or an email, you can use it. I'll walk you through it.</dd>
-          <dt>Can I cancel upkeep?</dt>
-          <dd>Yes, anytime. The setup is yours either way.</dd>
+          <dt>Can I cancel a monthly plan?</dt>
+          <dd>Yes, anytime. Monthly plans are month to month with no contract. The setup is yours either way.</dd>
+          <dt>Do I have to sign a contract?</dt>
+          <dd>No. Monthly plans are month to month, and you can cancel anytime.</dd>
+          <dt>How does payment work?</dt>
+          <dd>Half the setup fee up front, and half once setup is done and you've seen it working. Monthly plans are billed in advance each month.</dd>
+          <dt>Are there tool costs?</dt>
+          <dd>Most tools are free. If a plan needs a paid tool, like a missed-call texting app, it's set up in your name and I tell you the cost before we start.</dd>
         </dl>
       </div>
     </section>
@@ -303,7 +370,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p><strong>IamSam · Front Desk Helper Setup</strong> · David Findley · North Webster, IN</p>
+      <p><strong>IamSam · Front Desk Helper</strong> · David Findley · North Webster, IN</p>
       <p>P.O. Box 154, North Webster, IN 46555</p>
       <p><a href="tel:+12313840240">231-384-0240</a> · <a href="mailto:findleydavid3@gmail.com?subject=IamSam%20question">findleydavid3@gmail.com</a></p>
       <p><a href="/">David Findley home</a></p>
